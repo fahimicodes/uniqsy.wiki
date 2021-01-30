@@ -1,4 +1,3 @@
-Uniqsy, an Etsy clone, is an online application to purchase or sell handmade products, arts, and crafts.
 
 ### 1. Hosting on Heroku (02/08/2021)
 
