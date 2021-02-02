@@ -19,6 +19,8 @@
 | column name | data type | details               |
 |-------------|-----------|-----------------------|
 | `id`          | integer   | not null, primary key |
+| `created_at`      | datetime  | not null                  |
+| `updated_at`      | datetime  | not null                  |
 
 ## `products`
 
@@ -35,17 +37,32 @@
 * `seller_id` references `users`
 * index on `seller_id`
 
+## `cart_items`
+
+| column name | data type | details                        |
+|-------------|-----------|--------------------------------|
+| `id`          | integer   | not null, primary key          |
+| `product_id`  | integer   | not null, indexed, foreign key |
+| `cart_id`     | integer   | not null, indexed, foreign key |
+| `created_at`  | datetime  | not null                       |
+| `updated_at`  | datetime  | not null                       |
+
+* `product_id` references `products`
+* index on `product_id`
+* `cart_id` references `carts`
+* index on `cart_id`
+
 ## `reviews`
 
 | column name | data type | details                        |
 |-------------|-----------|--------------------------------|
-| id          | integer   | not null, primary key          |
-| content     | string    | not null                       |
-| rating      | integer   | not null                       |
-| product_id  | integer   | not null, indexed, foreign key |
-| user_id     | integer   | not null, indexed, foreign key |
-| created_at  | datetime  | not null                       |
-| updated_at  | datetime  | not null                       |
+| `id`          | integer   | not null, primary key          |
+| `content`     | string    | not null                       |
+| `rating`      | integer   | not null                       |
+| `product_id`  | integer   | not null, indexed, foreign key |
+| `user_id`     | integer   | not null, indexed, foreign key |
+| `created_at`  | datetime  | not null                       |
+| `updated_at`  | datetime  | not null                       |
 
 * `product_id` references `products`
 * index on `product_id`
