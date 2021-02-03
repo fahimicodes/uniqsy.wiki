@@ -28,7 +28,7 @@
 |-------------|-----------|--------------------------------|
 | `id`          | integer   | not null, primary key          |
 | `title`       | string    | not null                       |
-| `price`       | integer   | not null                       |
+| `price`       | float   | not null                       |
 | `description` | string    | not null                       |
 | `seller_id`     | integer   | not null, indexed, foreign key |
 | `created_at`      | datetime  | not null                  |
