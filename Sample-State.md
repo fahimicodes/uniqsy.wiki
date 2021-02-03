@@ -11,9 +11,9 @@
       },
       2: {
         id: 2,
-        title: "Beautiful home decor",
-        price: 20.00,
-        description: "Handmade chair to last forever",
+        title: "Beautiful home decor rug",
+        price: 100.00,
+        description: "Hand-woven",
         seller_id: 4
       }
     },
@@ -25,7 +25,7 @@
       },
       2: {
         id: 2,
-        email: "example2@domain.com",
+        email: "email@gmail.com",
         first_name: "Jack",
       }
     },
@@ -38,9 +38,9 @@
         user_id: 4
       },
       2: {
-        id: 1,
+        id: 2,
         content: "Totally recommend this decor",
-        rating: 5,
+        rating: 4,
         product_id: 3,
         user_id: 4
       }
