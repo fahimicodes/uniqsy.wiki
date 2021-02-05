@@ -11,13 +11,15 @@
 * Each product will have an image, description, and price shown.
 
 ### 4. Shopping Cart (02/14/2021, 2 days)
-* Users must be signed in in order to add items to their shopping cart.
-* Users can add to their shopping cart and view their shopping cart.
+* Users must be signed in to order and add items to their shopping cart.
+* Users can view their shopping cart.
+* Users can update their shopping through changing quantity or delete items in the shopping cart.
 
 ### 5. Reviews (02/16/2021, 2 days)
 * Users must be signed in before they can add a review.
 * Users can update and delete their reviews.
 * All users can view the reviews of a product. 
+* Seller cannot add review to its own product.
 
 ### 6. Search (02/17/2021, 1 day)
 * Users can search any products in the search box provided.
