@@ -7,26 +7,26 @@
         title: "Fancy chair",
         price: 20.00,
         description: "Handmade chair to last forever",
-        seller_id: 3
+        sellerId: 3
       },
       2: {
         id: 2,
         title: "Beautiful home decor rug",
         price: 100.00,
         description: "Hand-woven",
-        seller_id: 4
+        sellerId: 4
       }
     },
     users: {
       1: {
         id: 1,
         email: "example@domain.com",
-        first_name: "Claudia",       
+        firstName: "Claudia",       
       },
       2: {
         id: 2,
         email: "email@gmail.com",
-        first_name: "Jack",
+        firstName: "Jack",
       }
     },
     reviews: {
@@ -34,45 +34,37 @@
         id: 1,
         content: "Comfortable and cozy chair",
         rating: 5,
-        product_id: 3,
-        user_id: 4
+        productId: 3,
+        userId: 4
       },
       2: {
         id: 2,
         content: "Totally recommend this decor",
         rating: 4,
-        product_id: 3,
-        user_id: 4
+        productId: 3,
+        userId: 4
       }
     },
-    carts: {
+    cartItems: {
       1: {
         id: 1,
+        productId: 4,
+        userId: 5,
+        quantity: 2
       },
       2: {
         id: 2,
-      }
-    },
-    cart_items: {
-      1: {
-        id: 1,
-        product_id: 4,
-        cart_id: 5
-      },
-      2: {
-        id: 2,
-        product_id: 5,
-        cart_id: 1
+        productId: 5,
+        userId: 1,
+        quantity: 1
       }
     }
   },
   ui: {
-    loading: true/false,
-    modal: true/false
+    modal: true
   },
   errors: {
-    login: ["Incorrect email/password combination"],
-    reviewForm: ["Review content cannot be blank"],
+    session: ["Incorrect email/password combination"],
   },
   session: { currentUserId: 25 }
 }
