@@ -3,7 +3,6 @@
 
 ## API Endpoints
 ### `users`
-* `GET /api/users` - returns the user information of displayed products and reviews
 * `POST /api/users` - sign up 
 
 ### `session`
@@ -14,15 +13,13 @@
 * `GET /api/products` - returns products  
 * `GET /api/products/:id` - returns product and also for the search feature
 
-### `carts`
-* `GET /api/carts/:id` - returns a cart
 
 ### `cart_items`
 * `POST /api/cart_items` - adds item to cart
+* `PATCH /api/cart_items/:id` - edits quantity 
+* `DELETE /api/cart_items/:id` - removes item
 
 ### `reviews`
-* `GET /api/reviews` - returns relevant reviews
-* `GET /api/review/:id` - returns review
 * `POST /api/reviews` - creates a review
-* `PATCH /api/reviews/:id` - edit a review
-* `DELETE /api/reviews/:id` - remove a review
+* `PATCH /api/reviews/:id` - edits a review
+* `DELETE /api/reviews/:id` - removes a review
