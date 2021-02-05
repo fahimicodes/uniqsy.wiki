@@ -14,13 +14,6 @@
 * index on `email, unique: true`
 * index on `session_token, unique: true`
 
-## `carts`
-
-| column name | data type | details               |
-|-------------|-----------|-----------------------|
-| `id`          | integer   | not null, primary key |
-| `created_at`      | datetime  | not null                  |
-| `updated_at`      | datetime  | not null                  |
 
 ## `products`
 
@@ -43,14 +36,15 @@
 |-------------|-----------|--------------------------------|
 | `id`          | integer   | not null, primary key          |
 | `product_id`  | integer   | not null, indexed, foreign key |
-| `cart_id`     | integer   | not null, indexed, foreign key |
+| `user_id`     | integer   | not null, indexed, foreign key |
+| `quantity`    | integer   | not null                       |
 | `created_at`  | datetime  | not null                       |
 | `updated_at`  | datetime  | not null                       |
 
 * `product_id` references `products`
 * index on `product_id`
-* `cart_id` references `carts`
-* index on `cart_id`
+* `user_id` references `users`
+* index on `user_id`
 
 ## `reviews`
 
