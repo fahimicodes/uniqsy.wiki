@@ -66,6 +66,6 @@
   errors: {
     session: ["Incorrect email/password combination"],
   },
-  session: { currentUserId: 25 }
+  session: { id: 25 }
 }
 ```
