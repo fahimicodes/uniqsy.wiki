@@ -7,7 +7,8 @@
   + `UserForm`
 + `/products/:productId`
   + `ProductShow`
+  + `ReviewForm`
+  + `ReviewIndex`
 + `/cartItems/:cartItemId`
   + `CartShow`
-+ `/cartItems`
-  + `ItemsShow`
+
