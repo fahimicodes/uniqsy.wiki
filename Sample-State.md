@@ -7,14 +7,16 @@
         title: "Fancy chair",
         price: 20.00,
         description: "Handmade chair to last forever",
-        sellerId: 3
+        sellerId: 3,
+        imageUrl: http://imageurl.com/image1
       },
       2: {
         id: 2,
         title: "Beautiful home decor rug",
         price: 100.00,
         description: "Hand-woven",
-        sellerId: 4
+        sellerId: 4,
+        imageUrl: http://imageurl.com/image2
       }
     },
     users: {
