@@ -3,7 +3,7 @@
 Uniqsy, an Etsy clone, is an online application to purchase or sell handmade products, arts, and crafts.
 
 ## Design Documents
-[Uniqsy Live](https://github.com/Sediqa-Fahimi/uniqsy/wiki)
+[Uniqsy Live](https://uniqsy.herokuapp.com/#/)
 
 * [MVP list](https://github.com/Sediqa-Fahimi/uniqsy/wiki/MVP-List)
 * [Schema](https://github.com/Sediqa-Fahimi/uniqsy/wiki/Schema)
