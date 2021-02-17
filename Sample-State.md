@@ -51,14 +51,12 @@
       1: {
         id: 1,
         productId: 4,
-        userId: 5,
-        quantity: 2
+        userId: 5
       },
       2: {
         id: 2,
         productId: 5,
-        userId: 1,
-        quantity: 1
+        userId: 1
       }
     }
   },
