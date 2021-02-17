@@ -13,7 +13,7 @@
 ### 4. Shopping Cart (02/14/2021, 2 days)
 * Users must be signed in to order and add items to their shopping cart.
 * Users can view their shopping cart.
-* Users can update their shopping through changing quantity or delete items in the shopping cart.
+* Users can delete items in the shopping cart.
 
 ### 5. Reviews (02/16/2021, 2 days)
 * Users must be signed in before they can add a review.
