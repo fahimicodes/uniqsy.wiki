@@ -15,8 +15,8 @@
 
 
 ### `cart_items`
+* `GET /api/cart_items` - returns all items in the cart
 * `POST /api/cart_items` - adds item to cart
-* `PATCH /api/cart_items/:id` - edits quantity 
 * `DELETE /api/cart_items/:id` - removes item
 
 ### `reviews`
