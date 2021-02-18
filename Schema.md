@@ -20,8 +20,8 @@
 | column name | data type | details                        |
 |-------------|-----------|--------------------------------|
 | `id`          | integer   | not null, primary key          |
-| `title`       | text    | not null                       |
-| `price`       | float   | not null                       |
+| `title`       | text    | not null, indexed                |
+| `price`       | decimal   | not null                       |
 | `description` | text    | not null                       |
 | `seller_id`     | integer   | not null, indexed, foreign key |
 | `created_at`      | datetime  | not null                  |
@@ -29,6 +29,7 @@
 
 * `seller_id` references `users`
 * index on `seller_id`
+* index on `title`
 
 ## `cart_items`
 
