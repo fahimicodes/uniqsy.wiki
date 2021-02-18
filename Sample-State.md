@@ -8,7 +8,7 @@
         price: 20.00,
         description: "Handmade chair to last forever",
         sellerId: 3,
-        imageUrl: http://imageurl.com/image1
+        photoUrl: http://imageurl.com/image1
       },
       2: {
         id: 2,
@@ -16,7 +16,7 @@
         price: 100.00,
         description: "Hand-woven",
         sellerId: 4,
-        imageUrl: http://imageurl.com/image2
+        photoUrl: http://imageurl.com/image2
       }
     },
     users: {
