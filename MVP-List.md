@@ -17,7 +17,7 @@
 
 ### 5. Reviews (02/16/2021, 2 days)
 * Users must be signed in before they can add a review.
-* Users can update and delete their reviews.
+* Users can update and delete their own reviews.
 * All users can view the reviews of a product. 
 * Seller cannot add review to its own product.
 
